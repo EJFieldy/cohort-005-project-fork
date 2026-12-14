@@ -4,5 +4,4 @@ export {
   getModuleById,
   getUserById,
   flattenCourseLessons,
-  type FlatLesson,
 } from "./lib/course";
